@@ -1,0 +1,5 @@
+﻿Besaran,Program(cm),Asli(cm),Selisih(cm),Error (%),Std(cm)
+Tinggi orang,174.23,174.00,0.23,0.13,N/A
+Panjang buku,30.07,30.00,0.07,0.23,N/A
+Lebar buku,21.36,21.00,0.36,1.71,N/A
+Rata-rata error relatif,,,,0.69,
