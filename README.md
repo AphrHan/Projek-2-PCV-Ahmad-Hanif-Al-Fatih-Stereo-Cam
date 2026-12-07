@@ -1,18 +1,18 @@
 # Real-Time Human and Object Measurement Using Stereo Vision
 
-## Deskripsi Program
+## Deskripsi Kode
 
-Program ini merupakan proyek mata kuliah Pengolahan Citra dan Video yang mengimplementasikan teknologi **Stereo Vision** untuk mengukur dimensi manusia dan objek secara real-time menggunakan dua kamera.
+Kode disini merupakan proyek dari Pengolahan Citra dan Video yang mengimplementasikan **Stereo Vision** untuk mengukur dimensi manusia dan objek secara real time/video menggunakan Stereo Cam.
 
-Program dirancang untuk mendeteksi manusia secara otomatis, melakukan tracking terhadap objek yang dipegang, serta mengestimasi tinggi badan, panjang dan lebar objek, dan kedalaman objek terhadap kamera dalam satuan sentimeter.
+Kode dirancang untuk mendeteksi manusia secara otomatis, melakukan tracking terhadap objek yang dipegang, serta mengestimasi tinggi badan, panjang dan lebar objek, dan kedalaman objek terhadap kamera dalam sentimeter.
 
-Program dikembangkan menggunakan Python dengan library OpenCV dan NumPy.
+Kode ini dibuat dan dikembangkan dengan Python dengan library OpenCV dan NumPy.
 
-## Konsep Program
+## Konsep Kode
 
-Program memanfaatkan perbedaan sudut pandang antara kamera kiri dan kanan untuk memperoleh informasi kedalaman suatu objek. Perbedaan posisi piksel pada kedua citra disebut disparity.
+Kode memanfaatkan perbedaan sudut pandang antara kamera kiri dan kanan untuk memperoleh informasi kedalaman suatu objek. Perbedaan posisi piksel pada kedua citra disebut disparity.
 
-Informasi disparity digunakan untuk melakukan rekonstruksi tiga dimensi sehingga ukuran fisik objek dapat diperkirakan tanpa melakukan pengukuran secara langsung menggunakan alat ukur.
+Informasi disparity digunakan untuk melakukan rekonstruksi tiga dimensi sehingga ukuran objek dapat diperkirakan tanpa melakukan pengukuran secara langsung menggunakan alat ukur.
 
 Spesifikasi yang digunakan:
 
@@ -59,7 +59,7 @@ Hasil pengolahan dapat disimpan dalam format MP4 menggunakan `cv2.VideoWriter()`
 
 Evaluasi dilakukan dengan membandingkan hasil pengukuran program dengan ukuran aktual manusia dan objek. Program menghitung selisih pengukuran, persentase error, rata-rata error relatif, dan standar deviasi apabila tersedia beberapa sampel. Hasil evaluasi ditampilkan pada terminal dan disimpan dalam format CSV.
 
-## Struktur dan Fungsi Kode
+## Struktur dan Fungsi Dari Kode
 
 | File | Fungsi |
 |---|---|
@@ -88,6 +88,6 @@ Evaluasi dilakukan dengan membandingkan hasil pengukuran program dengan ukuran a
 - Implementasi penyimpanan video hasil pengolahan.
 - Perhitungan dan evaluasi error pengukuran.
 
-## Keterbatasan Program
+## Keterbatasan
 
-Hasil pengukuran dipengaruhi oleh pencahayaan, kualitas kalibrasi, posisi objek, dan kestabilan tracking. Pemilihan ROI objek masih dilakukan secara manual pada awal program, dan pengukuran ketebalan objek belum didukung.
+Hasil pengukuran dipengaruhi oleh pencahayaan, kualitas kalibrasi, posisi objek, dan kestabilan tracking. Pemilihan ROI objek masih dilakukan secara manual pada awal program, dan pengukuran ketebalan objek belum bisa.
