@@ -91,3 +91,7 @@ Evaluasi dilakukan dengan membandingkan hasil pengukuran program dengan ukuran a
 ## Keterbatasan
 
 Hasil pengukuran dipengaruhi oleh pencahayaan, kualitas kalibrasi, posisi objek, dan kestabilan tracking. Pemilihan ROI objek masih dilakukan secara manual pada awal program, dan pengukuran ketebalan objek belum bisa.
+
+
+https://github.com/user-attachments/assets/f2d69b23-b341-4860-b103-8c9c46a62fdf
+
